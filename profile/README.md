@@ -4,7 +4,7 @@ This organization brings together my personal development projects in software, 
 
 ## Published work
 
-My released game mods and Foundry VTT modules are listed on my [personal GitHub profile](https://github.com/Chrisrous).
+My released game mods and Foundry VTT modules are listed on my [personal GitHub profile](https://github.com/Chrisrous) and [portfolio website](https://chrisrous.github.io/).
 
 | Project | Platform |
 | --- | --- |
